@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { * { @apply border-slate-200; } body { @apply min-h-screen bg-slate-50 font-sans text-slate-900 antialiased; } button, input, select { font: inherit; } }
+@layer components { .panel { @apply rounded-2xl border border-slate-200 bg-white shadow-soft; } .section-title { @apply text-lg font-semibold tracking-tight text-slate-900; } }
+

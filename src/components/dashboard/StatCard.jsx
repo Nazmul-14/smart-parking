@@ -1,0 +1,3 @@
+import { motion } from 'framer-motion'
+export default function StatCard({ label, value, helper, icon: Icon, accent = 'emerald' }) { const colors = { emerald: 'bg-emerald-50 text-emerald-600', blue: 'bg-blue-50 text-blue-600', amber: 'bg-amber-50 text-amber-600' }; return <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="panel p-5"><div className="flex items-start justify-between"><div><p className="text-sm font-medium text-slate-500">{label}</p><p className="mt-2 text-3xl font-bold tracking-tight text-slate-900">{value}</p><p className="mt-2 text-xs font-medium text-slate-500">{helper}</p></div><div className={`rounded-xl p-3 ${colors[accent]}`}><Icon size={22} /></div></div></motion.div> }
+

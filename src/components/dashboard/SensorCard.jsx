@@ -1,0 +1,4 @@
+import { HiOutlineFire, HiOutlineLightningBolt, HiOutlineStatusOnline } from 'react-icons/hi'
+const icons = { gas: HiOutlineLightningBolt, fire: HiOutlineFire, sensor: HiOutlineStatusOnline }
+export default function SensorCard({ sensor }) { const Icon = icons[sensor.icon]; return <div className="rounded-xl border border-slate-200 p-4"><div className="flex items-center gap-3"><div className="rounded-lg bg-emerald-50 p-2 text-emerald-600"><Icon size={19} /></div><div className="min-w-0"><p className="text-sm font-semibold text-slate-800">{sensor.name}</p><p className="truncate text-xs text-slate-500">{sensor.detail}</p></div><span className="ml-auto flex items-center gap-1.5 text-xs font-semibold text-emerald-600"><i className="h-2 w-2 rounded-full bg-emerald-500" />{sensor.value}</span></div></div> }
+
